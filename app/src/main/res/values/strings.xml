@@ -1,0 +1,57 @@
+<resources>
+    <string name="app_name">My Expense Note</string>
+    
+    <!-- Main Screen -->
+    <string name="laporan">Laporan</string>
+    <string name="pengaturan">Pengaturan</string>
+    <string name="change_profile">Ganti Profil</string>
+    <string name="pengeluaran">Pengeluaran</string>
+    <string name="pendapatan">Pendapatan</string>
+    <string name="judul_pengeluaran">Judul Pengeluaran</string>
+    <string name="judul_pendapatan">Judul Pendapatan</string>
+    <string name="keterangan">Keterangan</string>
+    <string name="nominal">Nominal</string>
+    <string name="nominal_pengeluaran">Nominal Pengeluaran</string>
+    <string name="nominal_pendapatan">Nominal Pendapatan</string>
+    <string name="slide_to_record">Geser untuk Catat</string>
+    <string name="catat_pengeluaran">Catat pengeluaran</string>
+    <string name="catat_pendapatan">Catat pendapatan</string>
+    <string name="enter_amount">Masukkan Jumlah</string>
+    <string name="enter_title">Masukkan Judul</string>
+    <string name="total_expense">Total Pengeluaran</string>
+    <string name="no_expenses">Belum ada pengeluaran</string>
+    <string name="subtotal">Subtotal</string>
+    <string name="back">Kembali</string>
+    <string name="view_all_reports">Lihat Semua Laporan</string>
+    
+    <!-- Settings Screen -->
+    <string name="profile_settings">Pengaturan Profil</string>
+    <string name="add_profile">Tambah Profil</string>
+    <string name="edit_profile">Edit Profil</string>
+    <string name="delete_profile">Hapus Profil</string>
+    <string name="profile_name">Nama Profil</string>
+    <string name="set_as_default">Jadikan Default</string>
+    <string name="default_profile">Profil Default</string>
+    <string name="save">Simpan</string>
+    <string name="cancel">Batal</string>
+    <string name="delete">Hapus</string>
+    <string name="confirm_delete">Yakin ingin menghapus profil ini?</string>
+    <string name="cannot_delete_default">Tidak dapat menghapus profil default</string>
+    <string name="profile_name_required">Nama profil harus diisi</string>
+    
+    <!-- Date Format -->
+    <string name="today">Hari ini</string>
+    <string name="yesterday">Kemarin</string>
+    
+    <!-- Currency -->
+    <string name="currency_format">Rp %s</string>
+    
+    <!-- Validation -->
+    <string name="amount_required">Nominal harus diisi</string>
+    <string name="title_required">Judul harus diisi</string>
+    <string name="expense_saved">Pengeluaran berhasil dicatat</string>
+    
+    <!-- Keyboard -->
+    <string name="delete_key">⌫</string>
+    <string name="decimal_separator">.</string>
+</resources>
